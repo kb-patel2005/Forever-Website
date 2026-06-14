@@ -102,7 +102,7 @@ const Post: React.FC<PostProps> = ({
                         />
                     ) : (
                         <div className="w-14 h-14 rounded-full bg-indigo-100 flex items-center justify-center font-bold text-indigo-600 text-lg">
-                            {author.charAt(0).toUpperCase()}
+                            {(author?.charAt(0)?.toUpperCase()) || "U"}
                         </div>
                     )}
 

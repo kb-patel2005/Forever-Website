@@ -98,7 +98,7 @@ const UserPost: React.FC<UserPostProps> = ({
                         />
                     ) : (
                         <div className="w-12 h-12 rounded-full bg-indigo-100 flex items-center justify-center font-bold text-indigo-600">
-                            {username.charAt(0)}
+                            {username?.charAt(0) || "U"}
                         </div>
                     )}
                     <div>
