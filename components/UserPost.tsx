@@ -41,7 +41,7 @@ const UserPost: React.FC<UserPostProps> = ({
 
         try {
             const res = await axios.post(
-                `http://localhost:5000/post/comment/${postId}`,
+                `https://foreever-backend.onrender.com/post/comment/${postId}`,
                 { message: newComment },
                 {
                     headers: {
@@ -68,7 +68,7 @@ const UserPost: React.FC<UserPostProps> = ({
         const token = localStorage.getItem("token");
         try {
             const res = await axios.put(
-                `http://localhost:5000/post/like/${postId}`,
+                `https://foreever-backend.onrender.com/post/like/${postId}`,
                 {},
                 {
                     headers: {

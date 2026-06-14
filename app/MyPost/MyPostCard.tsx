@@ -32,7 +32,7 @@ const MyPostCard: React.FC<UserPostProps> = ({
     const deletePost = async () => {
         try {
             const token = localStorage.getItem("token")
-            const res = await axios.delete(`http://localhost:5000/delete/${postId}`, {
+            const res = await axios.delete(`https://foreever-backend.onrender.com/delete/${postId}`, {
                 headers: {
                     Authorization: `Bearer ${token}`,
                 },

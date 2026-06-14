@@ -11,14 +11,14 @@ export default function ChatRoom({ senderId, receiverId }: { senderId: string, r
 
     const overToken = localStorage.getItem("token");
 
-    const socket = io("http://localhost:5000", {
+    const socket = io("https://foreever-backend.onrender.com", {
         auth: { token: `${overToken}` },
         transports: ["websocket"]
     });
 
     const fetchChat = async () => {
         const token = localStorage.getItem("token");
-        await axios.get(`http://localhost:5000/chat/${roomId}`, {
+        await axios.get(`https://foreever-backend.onrender.com/chat/${roomId}`, {
             headers: { Authorization: `Bearer ${token}` }
         })
         .then(res => setMessages(res.data.messages))

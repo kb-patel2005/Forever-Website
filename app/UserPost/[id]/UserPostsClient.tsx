@@ -62,8 +62,8 @@ export default function UserPostsClient({ id }: UserPostsClientProps) {
 
         try {
             const endpoint = isFollowed
-                ? `http://localhost:5000/user/unfollow/${id}`
-                : `http://localhost:5000/user/follow/${id}`;
+                ? `https://foreever-backend.onrender.com/user/unfollow/${id}`
+                : `https://foreever-backend.onrender.com/user/follow/${id}`;
             const res = await axios.put(endpoint, {}, {
                 headers: {
                     Authorization: `Bearer ${token}`,
@@ -88,7 +88,7 @@ export default function UserPostsClient({ id }: UserPostsClientProps) {
     useEffect(() => {
         const fetchPosts = async () => {
             try {
-                const res = await axios.get(`http://localhost:5000/post/user/${id}`, {
+                const res = await axios.get(`https://foreever-backend.onrender.com/post/user/${id}`, {
                     params: { page: 1, limit: 5 },
                 });
 
@@ -103,7 +103,7 @@ export default function UserPostsClient({ id }: UserPostsClientProps) {
 
         const fetchUserDetails = async () => {
             try {
-                const res = await axios.get(`http://localhost:5000/user/user/${id}`);
+                const res = await axios.get(`https://foreever-backend.onrender.com/user/user/${id}`);
                 setUser(res.data);
                 console.log(user)
                 setFollower(res.data.followers || []);

@@ -32,7 +32,7 @@ export default function MyPost() {
       try {
         const token = localStorage.getItem("token");
 
-        const res = await axios.get("http://localhost:5000/post/userPost", {
+        const res = await axios.get("https://foreever-backend.onrender.com/post/userPost", {
           headers: { Authorization: `Bearer ${token}` },
         });
         setPosts(res.data);
@@ -52,7 +52,7 @@ export default function MyPost() {
     try {
       const token = localStorage.getItem("token");
       const res = await axios.post(
-        "http://localhost:5000/post/",
+        "https://foreever-backend.onrender.com/post/",
         newPost,
         {
           headers: { Authorization: `Bearer ${token}` },

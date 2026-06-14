@@ -25,7 +25,7 @@ export default function page() {
         setError('')
 
         try {
-            const response = await axios.post('http://localhost:5000/user/signup', formData)
+            const response = await axios.post('https://foreever-backend.onrender.com/user/signup', formData)
             setMessage('Signup request sent successfully.')
             console.log('Signup response:', response.data)
             localStorage.setItem("token",response.data.token)

@@ -18,7 +18,7 @@ function InnerProviders({ children }: ProvidersProps) {
 
     const fetchUser = async () => {
       try {
-        const res = await axios.get("http://localhost:5000/user/", {
+        const res = await axios.get("https://foreever-backend.onrender.com/user/", {
           headers: { Authorization: `Bearer ${existedtoken}` },
         });
 

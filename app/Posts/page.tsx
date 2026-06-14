@@ -38,7 +38,7 @@ export default function PostsPage() {
 
             try {
                 const response = await axios.get(
-                    `http://localhost:5000/post/?page=${page}&limit=${limit}`
+                    `https://foreever-backend.onrender.com/post/?page=${page}&limit=${limit}`
                 );
                 const data = response.data;
                 const postsData = Array.isArray(data.posts)
